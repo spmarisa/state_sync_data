@@ -1,0 +1,7 @@
+new_checkout_flow: true
+split_payments: false
+instant_refunds: true
+saved_cards: true
+buy_now_pay_later: false
+fraud_detection_v2: true
+dynamic_currency_conversion: false

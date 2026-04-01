@@ -1,0 +1,13 @@
+daily_limit:
+  standard: 5000
+  vip: 50000
+
+transaction_limit:
+  min: 1
+  max: 10000
+
+currencies:
+  - USD
+  - EUR
+  - GBP
+  - INR

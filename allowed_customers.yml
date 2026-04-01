@@ -1,0 +1,7 @@
+customer_ids:
+  - 1001
+  - 1002
+  - 1003
+
+vip_customers:
+  - 1001

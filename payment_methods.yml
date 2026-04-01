@@ -1,0 +1,9 @@
+enabled:
+  - credit_card
+  - debit_card
+  - paypal
+  - apple_pay
+
+disabled:
+  - crypto
+  - bank_transfer
